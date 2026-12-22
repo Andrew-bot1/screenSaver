@@ -1,0 +1,17 @@
+{
+  "name": "connect4-desktop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "assets/scripts/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@electron/get": "^5.0.0",
+    "electron": "^31.7.7"
+  }
+}

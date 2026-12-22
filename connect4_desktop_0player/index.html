@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect 4</title>
+    <link rel="stylesheet" href="assets/styles/style.css">
+</head>
+<style>
+    html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        background-color: black;
+        overflow: hidden;
+    }
+</style>
+<body>
+    <div id="board-container">
+        
+            
+        <div id="score-container">
+            <div id="player1-score" class="score">Red: 0</div>
+            <div id="player2-score" class="score">Yellow: 0</div>
+        </div>
+        <img src="assets/images/Connect4_Empty.PNG" alt="Connect 4 Board" id="board-image">
+
+        <!-- strips for columns -->
+        <img src="assets/images/strip.png" id = "strip1" class="strip" data-column="1" alt="Strip 1">
+        <img src="assets/images/strip.png" id = "strip2" class="strip" data-column="2" alt="Strip 2">
+        <img src="assets/images/strip.png" id = "strip3" class="strip" data-column="3" alt="Strip 3">
+        <img src="assets/images/strip.png" id = "strip4" class="strip" data-column="4" alt="Strip 4">
+        <img src="assets/images/strip.png" id = "strip5" class="strip" data-column="5" alt="Strip 5">
+        <img src="assets/images/strip.png" id = "strip6" class="strip" data-column="6" alt="Strip 6">
+        <img src="assets/images/strip.png" id = "strip7" class="strip" data-column="7" alt="Strip 7">
+    </div>
+    
+    </div>
+
+    <script src="assets/scripts/renderer.js"></script>
+    <script src="assets/scripts/script.js"></script>
+    
+
+    <!-- <div id = "replay-container">
+        <button id="replay-button">Replay</button>
+    </div> -->
+</body>
+</html>
